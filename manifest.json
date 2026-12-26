@@ -1,0 +1,16 @@
+{
+"name": "My Love Photo Widget",
+"short_name": "Ichchha",
+"start_url": "./index.html",
+"display": "standalone",
+"background_color": "#14081c",
+"theme_color": "#14081c",
+"icons": [
+{
+"src": "icon.png",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any maskable"
+}
+]
+}
